@@ -59,12 +59,10 @@ address{font-style:normal;display:grid;gap:4px;justify-items:start}
 .kepek{display:grid;grid-template-columns:2.25fr 1fr}
 .kepek img{width:100%;height:100%;max-height:640px;object-fit:cover}
 
-.kapcsolat{background:var(--rozsa);color:var(--ej);padding:clamp(64px,8vw,120px) var(--pad);display:grid;grid-template-columns:1fr auto;gap:8px 40px;align-items:center}
-.kapcsolat h2{grid-row:span 2}
-.kapcsolat a{font-size:var(--kozep);text-decoration:none;min-height:64px}
-.insta a{display:block;width:max-content;min-height:48px;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.kapcsolat{background:var(--rozsa);color:var(--ej);padding:clamp(64px,8vw,120px) var(--pad);display:grid;grid-template-columns:1fr 1fr;gap:56px 40px}
+.kapcsolat p{margin:20px 0 6px}
+.kapcsolat a{display:block;width:max-content;min-height:52px;font-size:var(--kozep);text-underline-offset:6px;text-decoration-thickness:3px}
 .kapcsolat a:hover,.link:hover{color:var(--piros)}
-.kapcsolat small{display:block;font:600 18px/1.4 Instrument,sans-serif}
 footer{padding:28px var(--pad);display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between}
 footer a{display:inline-block;padding:10px 0}
 .toast{position:fixed;left:16px;right:16px;bottom:20px;margin:auto;max-width:360px;background:var(--rozsa);color:var(--ej);padding:14px 18px;text-align:center;font-weight:600;visibility:hidden}
@@ -89,7 +87,6 @@ footer a{display:inline-block;padding:10px 0}
   .hely-sor,.belepo,.kapcsolat{grid-template-columns:minmax(0,1fr)}
   .belepo{gap:32px}
   .ar h2{font-size:27vw}
-  .kapcsolat h2{grid-row:auto;margin-bottom:16px}
   .helyszin{padding:0 var(--pad) 40px}
   .kepek,.helyszin{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;scrollbar-width:none}
   .kepek::-webkit-scrollbar,.helyszin::-webkit-scrollbar{display:none}
