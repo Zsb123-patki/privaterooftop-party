@@ -35,6 +35,9 @@ h1{font-family:Anybody,Impact,sans-serif;font-weight:900;text-transform:uppercas
 
 .hely{padding:clamp(96px,11vw,170px) var(--pad) 0}
 .hely h2{max-width:12ch}
+.terek{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:clamp(28px,4vw,56px)}
+.terek div{display:flex;flex-direction:column-reverse}
+.terek dd{font:900 var(--nagy)/1 Anybody,Impact,sans-serif;font-stretch:60%;white-space:nowrap}
 .hely-sor{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin:clamp(28px,4vw,56px) 0;align-items:start}
 .hely-sor>p{max-width:34em}
 address{font-style:normal;display:grid;gap:4px;justify-items:start}
@@ -81,6 +84,7 @@ footer a{display:inline-block;padding:10px 0}
   .este ol{grid-template-columns:minmax(0,1fr);gap:14px}
   .este li,.este li:nth-child(2),.este li:nth-child(3){display:flex;align-items:baseline;justify-content:space-between;text-align:left}
   .este b{font-size:76px}
+  .terek{gap:16px}.terek dd{font-size:18vw}
   .hely-sor,.belepo,.kapcsolat{grid-template-columns:minmax(0,1fr)}
   .belepo{gap:32px}
   .ar h2{font-size:27vw}
@@ -88,6 +92,7 @@ footer a{display:inline-block;padding:10px 0}
   .helyszin{padding:0 var(--pad) 40px}
   .kepek,.helyszin{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;scrollbar-width:none}
   .kepek::-webkit-scrollbar,.helyszin::-webkit-scrollbar{display:none}
+  .helyszin img:nth-child(2),.helyszin img:nth-child(n+4){order:1}
   .kepek img,.helyszin img,.helyszin img:last-child{flex:0 0 84%;width:84%;height:auto;aspect-ratio:4/5;scroll-snap-align:center}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
