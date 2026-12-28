@@ -20,6 +20,8 @@ if(tag){
   rev.querySelector('button').onclick=()=>navigator.clipboard.writeText('@'+tag).then(()=>uzen('Kimásolva'),()=>uzen('@'+tag));
 }
 
+document.getElementById('szamla').onclick=()=>navigator.clipboard.writeText('11773425-05876811').then(()=>uzen('Kimásolva'),()=>uzen('11773425-05876811'));
+
 document.getElementById('naptar').onclick=()=>{
   const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Private Rooftop Party//HU','BEGIN:VEVENT','UID:private-rooftop-party-2026','DTSTAMP:20261228T200000Z','DTSTART:20261231T190000Z','DTEND:20270101T020000Z','SUMMARY:Private Rooftop Party','LOCATION:Guru Sky\\, Budapest\\, Lövőház utca 1-5. (Mammut)','END:VEVENT','END:VCALENDAR'].join('\r\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='private-rooftop-party.ics';a.click();
