@@ -1,5 +1,5 @@
-@font-face{font-family:Bodoni;src:url(fonts/bodoni-moda-latin-standard-normal.woff2) format('woff2');font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026}
-@font-face{font-family:Bodoni;src:url(fonts/bodoni-moda-latin-ext-standard-normal.woff2) format('woff2');font-weight:400 900;font-display:swap;unicode-range:U+0100-02AF}
+@font-face{font-family:Anybody;src:url(fonts/anybody-latin-standard-normal.woff2) format('woff2');font-weight:100 900;font-stretch:50% 150%;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026}
+@font-face{font-family:Anybody;src:url(fonts/anybody-latin-ext-standard-normal.woff2) format('woff2');font-weight:100 900;font-stretch:50% 150%;font-display:swap;unicode-range:U+0100-02AF}
 @font-face{font-family:Instrument;src:url(fonts/instrument-sans-latin-wght-normal.woff2) format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026}
 @font-face{font-family:Instrument;src:url(fonts/instrument-sans-latin-ext-wght-normal.woff2) format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0100-02AF}
 :root{--bor:#4b0a1d;--pezsgo:#ead8b5;--halk:#c9b795;--ej:#12090d;--vonal:#ead8b540;--pad:clamp(20px,5vw,80px);--koz:clamp(104px,13vw,208px);--kozep:clamp(24px,2.3vw,32px);--nagy:clamp(40px,5.2vw,76px)}
@@ -8,23 +8,28 @@ html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{font:400 17px/1.65 Instrument,system-ui,sans-serif;background:var(--ej);color:var(--pezsgo);overflow-x:hidden;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-h1,h2,h3,.tenyek dd,.este b,.miert dd,.adatok dd,.revtag b,.blokk a{font-family:Bodoni,Didot,serif;font-weight:400;font-variant-numeric:lining-nums}
-h2{font-variation-settings:"opsz" 28;font-size:var(--nagy);line-height:1.06;letter-spacing:-.015em;text-wrap:balance}
+h1,h2,h3,.tenyek dd,.este b,.miert dd,.adatok dd,.revtag b,.blokk a{font-family:Anybody,Impact,sans-serif;font-weight:800;font-stretch:75%}
+h2{font-size:var(--nagy);line-height:1.06;text-wrap:balance}
 h3{font-size:var(--kozep);line-height:1.2}
-.tenyek dd,.este b,.blokk a,.miert dd,h3{font-weight:500;font-variation-settings:"opsz" 11}
+.tenyek dd,.este b,.blokk a,.miert dd,h3{font-stretch:88%}
 .tart{width:100%;max-width:1520px;margin-inline:auto;padding-inline:var(--pad)}
 dt,.ar p,.blokk p,.szoveg,.fizetes p,.este li span,footer{color:var(--halk)}
 
-.hero{position:relative;overflow:hidden;background:url(img/fenyek.webp) 50% 50%/cover no-repeat,radial-gradient(70% 60% at 42% 48%,#6f152d,#6f152d00) var(--bor);min-height:var(--hero-h,760px);display:flex;flex-direction:column;justify-content:space-between;padding:0 max(var(--pad),calc((100vw - 1520px)/2 + var(--pad)))}
-.top{display:flex;justify-content:space-between;gap:16px;padding-top:26px;position:relative;z-index:3}
-h1{text-transform:uppercase;letter-spacing:-.02em;padding:24px 0}
-.l{display:block;white-space:nowrap;font-size:var(--fs);line-height:.9;width:max-content}
-.l3{margin-left:auto}
-.o{display:inline-block;position:relative;width:.8em;height:.7em;margin:0 .03em;font-style:normal}
-.o img{position:absolute;max-width:none;width:100%;left:0;bottom:-.05em}
-.o::before{content:"";position:absolute;left:50%;bottom:.88em;width:1px;height:200vw;background:var(--pezsgo);opacity:.7}
-.tenyek{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:20px 32px;border-top:1px solid var(--vonal);padding:22px 0 28px}
-.tenyek dd{font-size:var(--kozep);line-height:1.25;white-space:nowrap}
+.hero,.tenyek{--pad:clamp(16px,2.6vw,40px)}
+.tenyek dt{color:inherit}
+.hero{position:relative;overflow:hidden;background:radial-gradient(62% 50% at 45% 58%,#7c1833 0%,#7c183300 100%) var(--bor);color:var(--pezsgo);min-height:calc(var(--hero-h,760px) - 124px);padding-bottom:9vw;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;gap:16px;padding:16px var(--pad) 0;font-weight:600;position:relative;z-index:3;background:var(--bor)}
+h1{font-family:Anybody,Impact,sans-serif;font-weight:900;text-transform:uppercase;padding:0 var(--pad);margin-top:6px}
+.l{display:block;white-space:nowrap;line-height:.76;font-size:var(--fs);width:max-content}
+.o{display:inline-block;position:relative;width:var(--b);height:.7em;font-style:normal}
+.o img{position:absolute;max-width:none;width:100%;left:0;bottom:calc((.7em - var(--b))/2)}
+.o canvas{position:absolute;left:-1%;width:102%;aspect-ratio:1;bottom:calc((.7em - var(--b))/2 + var(--b)*.0145)}
+.o::before{content:"";position:absolute;left:50%;bottom:60%;width:2px;height:200vw;background:var(--ej)}
+.kezek{position:absolute;z-index:2;bottom:0;left:50%;transform:translateX(-50%);max-width:none}
+
+.tenyek{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:24px;padding:26px var(--pad) 30px;background:var(--pezsgo);color:var(--ej)}
+.tenyek dt{font-weight:600}
+.tenyek dd{font-size:var(--kozep);font-stretch:85%;white-space:nowrap}
 
 .este{display:grid;grid-template-columns:7fr 5fr;gap:clamp(40px,7vw,112px);align-items:center;padding-top:var(--koz)}
 .este>img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:52% 50%}
@@ -55,7 +60,7 @@ ol{list-style:none;margin:clamp(36px,4vw,60px) 0 20px}
 .miert dl div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-top:1px solid var(--vonal);padding:16px 0}
 .miert dl div:last-child{border-bottom:1px solid var(--vonal)}
 .miert dd{font-size:var(--kozep);line-height:1.25;white-space:nowrap}
-.ar h2{font-size:clamp(68px,11.5vw,172px);line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.ar h2{font-size:clamp(68px,11.5vw,172px);line-height:1;font-stretch:62%;font-weight:900;white-space:nowrap}
 .fizetes{border-top:1px solid var(--vonal);padding-top:22px;display:grid;gap:10px;justify-items:start}
 .revtag b{font-size:var(--nagy)}
 .gomb{display:inline-flex;align-items:center;min-height:54px;padding:0 30px;margin-right:20px;background:var(--pezsgo);color:var(--ej);font-weight:600;text-decoration:none}
@@ -74,14 +79,15 @@ footer a{display:inline-block;padding:10px 0}
 .toast.be{visibility:visible}
 :focus-visible{outline:2px solid #fff;outline-offset:4px}
 
-h1{--fs:min(17vw,268px)}
+.l{--fs:20vw;--b:17vw}
+.l1{font-stretch:108%}.l2{font-stretch:94%}.l3{font-stretch:132%}
+.kezek{width:58vw}
 @media (max-width:760px){
-  h1{--fs:20.5vw;margin-top:auto;padding-bottom:36px}
-  .l2 span{display:block}
-  .l2 span+span{margin-left:auto;width:max-content}
-  .l2{width:100%}
-  .top{padding-top:18px}
-  .tenyek{grid-template-columns:auto auto;padding-bottom:22px;gap:14px 24px}
+  .l{--fs:34vw;--b:21vw}
+  .l1{font-stretch:60.5%}.l2{font-stretch:50%}.l3{font-stretch:74%}
+  .hero{min-height:calc(var(--hero-h,700px) - 194px);padding-bottom:36vw}
+  .kezek{width:150vw}
+  .tenyek{grid-template-columns:auto auto;gap:18px 24px}
   .este,.hely,.belepo .tart,.kapcsolat{grid-template-columns:minmax(0,1fr)}
   .este>img{aspect-ratio:4/5}
   .adatok{grid-template-columns:1fr 1fr;gap:28px 20px}
