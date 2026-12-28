@@ -45,7 +45,6 @@ address{font-style:normal;display:grid;gap:4px;justify-items:start}
 .gomb:active,.link:active{transform:scale(.97)}
 .helyszin{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 calc(var(--pad)*-1)}
 .helyszin img{width:100%;height:100%;object-fit:cover}
-.helyszin img:last-child{grid-column:span 2;aspect-ratio:21/9}
 
 .belepo{margin-top:10px;background:var(--piros);display:grid;grid-template-columns:3fr 2fr;gap:40px;align-items:end;padding:clamp(56px,7vw,110px) var(--pad)}
 .ar h2{font-size:clamp(76px,13.4vw,210px);font-stretch:62%;font-weight:900;line-height:.86;white-space:nowrap}
@@ -91,6 +90,6 @@ footer a{display:inline-block;padding:10px 0}
   .kepek,.helyszin{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;scrollbar-width:none}
   .kepek::-webkit-scrollbar,.helyszin::-webkit-scrollbar{display:none}
   .helyszin img:nth-child(2),.helyszin img:nth-child(n+4){order:1}
-  .kepek img,.helyszin img,.helyszin img:last-child{flex:0 0 84%;width:84%;height:auto;aspect-ratio:4/5;scroll-snap-align:center}
+  .kepek img,.helyszin img{flex:0 0 84%;width:84%;height:auto;aspect-ratio:4/5;scroll-snap-align:center}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
