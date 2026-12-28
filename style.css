@@ -102,3 +102,16 @@ footer a{display:inline-block;padding:10px 0}
 }
 @media (max-width:370px){.top,.tenyek dt,.miert dt{font-size:15px}.tenyek dd,.miert dd{font-size:20px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Színvilág: alkonyat */
+:root{--smaragd:#1b1f6b;--ivor:#ffffff;--halk:#e6e1f5;--ej:#141650;--vonal:#ffffff4d}
+.hero{background:linear-gradient(180deg,#171b62 0%,#3a3aa8 26%,#6f55c4 52%,#a870bd 72%,#f7a57c 91%,#ffd28f 100%)}.top{background:none}
+.o::before{background:#ffffffb0}
+.tenyek{background:#ffd28f;color:#1a1c5c}
+main{background:linear-gradient(180deg,#141650 0%,#141650 38%,#2c2d8c 62%,#2c2d8c 100%)}
+.belepo{background:linear-gradient(180deg,#2c2d8c 0%,#5548b0 45%,#8a5fb8 100%)}
+.kapcsolat{color:#1a1c5c;--halk:#3b3566;--vonal:#1a1c5c55}
+.kapcsolat{max-width:none;padding-inline:max(var(--pad),calc((100% - 1520px)/2 + var(--pad)));background:linear-gradient(180deg,#ffb27a,#ffd28f)}
+.blokk a:hover{color:inherit}
+footer{max-width:none;background:#ffd28f;color:#3b3566}
+.gomb{background:#ffd28f;color:#1a1c5c}
