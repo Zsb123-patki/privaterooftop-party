@@ -8,7 +8,7 @@ float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.
 float folt(vec3 r,vec3 l,float k){return pow(max(dot(r,normalize(l)),0.),k);}
 vec3 szoba(vec3 r){
   vec3 k=mix(vec3(.05,.055,.085),vec3(.24,.27,.36),smoothstep(-.8,.9,r.y));
-  k+=vec3(.26,.06,.10)*smoothstep(.0,-.95,r.y);
+  k+=vec3(.04,.24,.18)*smoothstep(.0,-.95,r.y);
   float az=atan(r.x,r.z);
   float fe=pow(.5+.5*sin(az*7.+sin(r.y*5.)*1.6),7.);
   k+=vec3(.78,.84,1.)*1.1*fe*exp(-pow((r.y+.12)*2.6,2.));
