@@ -27,7 +27,7 @@ h1{font-family:Anybody,Impact,sans-serif;font-weight:900;text-transform:uppercas
 .o::before{content:"";position:absolute;left:50%;bottom:60%;width:2px;height:200vw;background:var(--ej)}
 .latkep{position:absolute;z-index:2;bottom:0;left:50%;transform:translateX(-50%);max-width:none}
 
-.tenyek{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:24px;padding:26px var(--pad) 30px;background:var(--ivor);color:var(--ej)}
+.tenyek{display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;gap:24px;padding:26px var(--pad) 30px;background:var(--ivor);color:var(--ej)}
 .tenyek dt{font-weight:600}
 .tenyek dd{font-size:var(--kozep);font-stretch:85%;white-space:nowrap}
 
@@ -86,7 +86,7 @@ footer a{display:inline-block;padding:10px 0}
 @media (max-width:760px){
   .l{--fs:34vw;--b:21vw}
   .l1{font-stretch:60.5%}.l2{font-stretch:50%}.l3{font-stretch:74%}
-  .hero{min-height:calc(var(--hero-h,700px) - 194px);padding-bottom:36vw}
+  .hero{min-height:calc(var(--hero-h,700px) - 262px);padding-bottom:36vw}
   .latkep{width:112vw}
   .tenyek{grid-template-columns:auto auto;gap:18px 24px}
   .este,.hely,.belepo .tart,.kapcsolat{grid-template-columns:minmax(0,1fr)}
