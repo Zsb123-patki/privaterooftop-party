@@ -117,3 +117,18 @@ main{background:linear-gradient(180deg,#141650 0%,#141650 38%,#2c2d8c 62%,#2c2d8
 .blokk a:hover{color:inherit}
 footer{max-width:none;background:#ffd28f;color:#3b3566}
 .gomb{background:#ffd28f;color:#1a1c5c}
+
+/* Fizetési határidő */
+.hatarido{background:#fff;color:#1a1c5c;padding-block:clamp(56px,6vw,96px)}
+.hatarido .tart{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,7vw,112px);align-items:center}
+.hatarido h2{font-size:clamp(40px,5.7vw,92px);line-height:1.04;font-weight:900}
+.hatarido h2 span{display:block;white-space:nowrap}
+.ma{font-style:normal}
+.hatarido p{color:#3b3566;max-width:32em}
+.fontos{font-weight:700}
+.hatarido .fontos{color:#1a1c5c;font-size:clamp(20px,1.7vw,24px);line-height:1.35;margin-bottom:14px}
+.hatarido .gomb{margin-top:26px;background:#1a1c5c;color:#fff}
+.hatarido :focus-visible{outline-color:#1a1c5c}
+.fizetes .fontos{color:#ffd28f}
+.fizetes{scroll-margin-top:24px}
+@media (max-width:760px){.hatarido .tart{grid-template-columns:minmax(0,1fr)}.hatarido h2{font-size:10.8vw}}

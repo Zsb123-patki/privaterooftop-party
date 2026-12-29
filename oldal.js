@@ -26,3 +26,6 @@ document.getElementById('naptar').onclick=()=>{
   const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Private Rooftop Party//HU','BEGIN:VEVENT','UID:private-rooftop-party-2026','DTSTAMP:20261228T200000Z','DTSTART:20261231T190000Z','DTEND:20270101T020000Z','SUMMARY:Private Rooftop Party','LOCATION:Guru Sky\\, Budapest\\, Lövőház utca 1-5. (Mammut)','END:VEVENT','END:VCALENDAR'].join('\r\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='private-rooftop-party.ics';a.click();
 };
+
+// A „ma” csak a határidő napján látszik (budapesti idő szerint dec. 29.)
+if(Date.now()>=Date.parse('2026-12-30T00:00:00+01:00'))document.querySelectorAll('.ma').forEach(e=>e.remove());

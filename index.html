@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://zsb123-patki.github.io/privaterooftop-party/img/megosztas-6.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171b62'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23ffd28f'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/anybody-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 <script>
@@ -36,6 +36,15 @@
   <div><dt>Belépő</dt><dd>12&nbsp;000&nbsp;Ft</dd></div>
   <div><dt>Létszám</dt><dd>max. 60 fő</dd></div>
 </dl>
+
+<section class="hatarido" id="hatarido"><div class="tart">
+  <h2><span>Fizetési határidő:</span> <span><i class="ma">ma, </i>dec. 29. éjfél</span></h2>
+  <div>
+    <p class="fontos">Aki addig nem fizet, azt sajnos nem tudjuk fogadni a bulin.</p>
+    <p>Tudjuk, hogy ez nagyon rövid határidő, és hogy későn szólunk. Sajnáljuk, de most csak így tudjuk megoldani. Köszönjük, hogy megértitek!</p>
+    <a class="gomb" href="#belepo-fizetes">Fizetek most</a>
+  </div>
+</div></section>
 
 <section class="este tart">
   <img src="img/csillagszoro.webp" alt="Barátok csillagszóróval az esti ég alatt" width="1800" height="1013" loading="lazy">
@@ -85,7 +94,8 @@
 </div>
 <div class="tart">
   <div class="ar"><p>Belépő fejenként</p><h2>12&nbsp;000&nbsp;Ft</h2></div>
-  <div class="fizetes">
+  <div class="fizetes" id="belepo-fizetes">
+    <p class="fontos">Határidő: <i class="ma">ma, </i>december&nbsp;29. éjfél</p>
     <h3>Revoluton utald</h3>
     <!-- A Revtag megadása: írd be a data-revtag értékét @ nélkül, és a gomb magától megjelenik. -->
     <div id="revolut" data-revtag="benede7q0a">
@@ -117,7 +127,7 @@
 </main>
 <footer class="tart"><span>Helyszín: <a href="https://gurusky.hu/" target="_blank" rel="noopener">gurusky.hu</a></span></footer>
 <div class="toast" role="status" aria-live="polite"></div>
-<script src="oldal.js?v=2"></script>
+<script src="oldal.js?v=3"></script>
 <script src="gomb.js?v=3"></script>
 </body>
 </html>
